@@ -1,0 +1,15 @@
+{
+	"name": "adfdevdemoproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0299f694-4f57-482a-aac9-27ad1556bec9",
+		"tenantId": "d939888a-40ef-4538-91e8-20884124db0b"
+	}
+}
